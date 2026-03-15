@@ -1,0 +1,169 @@
+/* Gallery.css */
+.gallery-page {
+    margin-top: 120px;
+    margin-bottom: 80px;
+}
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.gallery-header h2 {
+    margin-bottom: 10px;
+}
+
+.user-upload-cta {
+    margin-top: 20px;
+}
+
+.gallery-grid {
+    column-count: 3;
+    column-gap: 20px;
+}
+
+.gallery-item {
+    margin-bottom: 20px;
+    break-inside: avoid;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-item img {
+    width: 100%;
+    display: block;
+    transition: var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+@media (max-width: 992px) {
+    .gallery-grid {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 576px) {
+    .gallery-grid {
+        column-count: 1;
+    }
+}
+
+.empty-msg {
+    text-align: center;
+    grid-column: 1 / -1;
+    padding: 40px;
+    color: var(--text-light);
+}
+
+.login-prompt {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.admin-status-indicator {
+    background: #e8f5e9;
+    color: #2e7d32;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border: 1px solid #c8e6c9;
+}
+
+/* Admin Gallery Overlay & Actions */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.admin-gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    opacity: 0;
+    /* Hidden by default */
+    transition: var(--transition);
+    z-index: 5;
+}
+
+.gallery-item:hover .admin-gallery-overlay {
+    opacity: 1;
+    /* Show on hover */
+}
+
+.status-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    z-index: 10;
+}
+
+.status-badge.pending {
+    background-color: #f39c12;
+    color: white;
+}
+
+.status-badge.approved {
+    background-color: #27ae60;
+    color: white;
+    opacity: 0.8;
+}
+
+.admin-gallery-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.gal-approve-btn,
+.gal-reject-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.gal-approve-btn {
+    background-color: #2ecc71;
+}
+
+.gal-approve-btn:hover {
+    background-color: #27ae60;
+    transform: scale(1.1);
+}
+
+.gal-reject-btn {
+    background-color: #e74c3c;
+}
+
+.gal-reject-btn:hover {
+    background-color: #c0392b;
+    transform: scale(1.1);
+}

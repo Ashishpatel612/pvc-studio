@@ -1,0 +1,67 @@
+/* AuthForm.css */
+.auth-container {
+    min-height: calc(100vh - 80px);
+    /* Subtract navbar height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-light);
+    padding: 40px 20px;
+    margin-top: 80px;
+}
+
+.auth-box {
+    background: var(--primary-color);
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+.auth-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--accent-color);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.auth-box h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 30px;
+}
+
+.btn-block {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    font-size: 1.05rem;
+}
+
+.auth-links {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+.auth-links a {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.auth-links a:hover {
+    color: var(--accent-color);
+}

@@ -1,0 +1,14 @@
+{
+    "name": "pvc-studio-root",
+    "version": "1.0.0",
+    "description": "Root workspace for PVC Interior Studio",
+    "scripts": {
+        "dev:backend": "cd backend && npm run dev",
+        "dev:frontend": "cd frontend && npm run dev",
+        "dev": "npm run dev:backend & npm run dev:frontend",
+        "install-all": "cd backend && npm install && cd ../frontend && npm install"
+    },
+    "dependencies": {
+        "cloudinary": "^2.9.0"
+    }
+}
